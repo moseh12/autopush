@@ -10,7 +10,9 @@
    "id:14428": "pending",
    "id:14430": "pending"
   },
-  "htft-tips": {},
+  "htft-tips": {
+   "id:14435": "pending"
+  },
   "draws-tips": {
    "id:14429": "pending",
    "id:14432": "pending"
@@ -22,7 +24,7 @@
   "discount": "2026-11-28",
   "cashback": "2026-11-29",
   "daily": "2026-11-29",
-  "promo": "2026-11-29 10h"
+  "promo": "2026-11-29 11h"
  },
  "_recent": {
   "cashscoretips:newFree": [
@@ -40,6 +42,7 @@
    "5e64d318"
   ],
   "cashscoretips:promo": [
+   "563a25ce",
    "289e37a5",
    "09ade7ea",
    "86f4ef25",
@@ -77,11 +80,11 @@
    "24f5ccda"
   ],
   "cashscoretips:newVip": [
+   "ec3e3bbf",
    "cb726802",
    "309d3a91",
    "29c4b4a4",
-   "f7cae257",
-   "475b3d42"
+   "f7cae257"
   ],
   "cashscoretips:daily": [
    "d88abac4",
