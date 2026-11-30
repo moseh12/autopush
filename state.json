@@ -10,7 +10,9 @@
    "id:14463": "pending"
   },
   "draws-tips": {},
-  "premium-tips": {},
+  "premium-tips": {
+   "id:14469": "pending"
+  },
   "special-tips": {}
  },
  "_sent": {
@@ -79,11 +81,11 @@
    "fc04ac13"
   ],
   "cashscoretips:newVip": [
+   "8e58c892",
    "cb726802",
    "29c4b4a4",
    "8621375e",
-   "f7cae257",
-   "475b3d42"
+   "f7cae257"
   ],
   "cashscoretips:daily": [
    "d88abac4",
