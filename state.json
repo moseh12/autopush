@@ -10,11 +10,11 @@
    "id:14477": "pending"
   },
   "htft-tips": {
-   "id:14462": "pending",
+   "id:14462": "win",
    "id:14463": "pending"
   },
   "draws-tips": {
-   "id:14486": "pending",
+   "id:14486": "win",
    "id:14487": "win"
   },
   "premium-tips": {
@@ -23,8 +23,8 @@
   },
   "special-tips": {
    "id:14481": "pending",
-   "id:14483": "pending",
-   "id:14484": "pending"
+   "id:14483": "win",
+   "id:14484": "win"
   }
  },
  "_sent": {
@@ -83,16 +83,16 @@
    "7318acbf"
   ],
   "cashscoretips:wonVipMany": [
+   "b0a039b3",
    "e42f245f",
    "c37eb327",
-   "30c81527",
-   "954a5ac7"
+   "30c81527"
   ],
   "cashscoretips:wonVip": [
+   "441f06a3",
+   "9486e64d",
    "fc04ac13",
-   "24f5ccda",
-   "f9601f6b",
-   "9e4e94ec"
+   "24f5ccda"
   ],
   "cashscoretips:newVip": [
    "f7cae257",
