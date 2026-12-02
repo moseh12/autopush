@@ -22,10 +22,10 @@
    "id:14523": "pending"
   },
   "special-tips": {
-   "id:14524": "pending",
-   "id:14525": "pending",
-   "id:14526": "pending",
-   "id:14533": "pending"
+   "id:14524": "win",
+   "id:14525": "win",
+   "id:14526": "win",
+   "id:14533": "win"
   }
  },
  "_sent": {
@@ -84,10 +84,10 @@
    "93cbd9ec"
   ],
   "cashscoretips:wonVipMany": [
+   "954a5ac7",
    "15c2ac60",
    "b0a039b3",
-   "e42f245f",
-   "c37eb327"
+   "e42f245f"
   ],
   "cashscoretips:wonVip": [
    "fc04ac13",
