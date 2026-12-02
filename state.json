@@ -4,30 +4,12 @@
    "id:14488": "pending",
    "id:14494": "pending"
   },
-  "over-tips": {
-   "id:14504": "pending"
-  },
-  "daily-tips": {
-   "id:14501": "pending",
-   "id:14502": "pending"
-  },
-  "htft-tips": {
-   "id:14506": "pending",
-   "id:14507": "pending"
-  },
-  "draws-tips": {
-   "id:14508": "pending",
-   "id:14509": "pending"
-  },
-  "premium-tips": {
-   "id:14505": "pending",
-   "id:14510": "pending"
-  },
-  "special-tips": {
-   "id:14490": "pending",
-   "id:14513": "pending",
-   "id:14514": "pending"
-  }
+  "over-tips": {},
+  "daily-tips": {},
+  "htft-tips": {},
+  "draws-tips": {},
+  "premium-tips": {},
+  "special-tips": {}
  },
  "_sent": {
   "discount": "2026-12-01",
