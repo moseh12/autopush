@@ -1,14 +1,13 @@
 {
  "cashscoretips": {
   "sure-tips": {
-   "id:14544": "pending",
-   "id:14545": "pending"
+   "id:14544": "win",
+   "id:14545": "loss"
   },
   "over-tips": {},
   "daily-tips": {
-   "id:14542": "pending",
-   "id:14548": "pending",
-   "id:14556": "pending"
+   "id:14548": "win",
+   "id:14556": "win"
   },
   "htft-tips": {
    "id:14551": "pending",
@@ -25,7 +24,7 @@
   "special-tips": {
    "id:14558": "pending",
    "id:14562": "pending",
-   "id:14566": "pending"
+   "id:14566": "win"
   }
  },
  "_sent": {
@@ -84,16 +83,16 @@
    "8d741af6"
   ],
   "cashscoretips:wonVipMany": [
+   "c37eb327",
    "954a5ac7",
    "15c2ac60",
-   "b0a039b3",
-   "e42f245f"
+   "b0a039b3"
   ],
   "cashscoretips:wonVip": [
+   "9486e64d",
    "fc04ac13",
    "9e4e94ec",
-   "f9601f6b",
-   "441f06a3"
+   "f9601f6b"
   ],
   "cashscoretips:newVip": [
    "309d3a91",
@@ -118,10 +117,10 @@
    "b306f6e2"
   ],
   "cashscoretips:wonFree": [
+   "7a4707d1",
    "41111983",
    "e8e8167b",
-   "aa9d80bd",
-   "0e05d399"
+   "aa9d80bd"
   ],
   "cashscoretips:wonFreeMany": [
    "5c43fc7d",
