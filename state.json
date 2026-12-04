@@ -19,7 +19,7 @@
   },
   "premium-tips": {
    "id:14585": "pending",
-   "id:14592": "pending"
+   "id:14592": "win"
   },
   "special-tips": {
    "id:14579": "pending",
@@ -31,7 +31,7 @@
   "discount": "2026-12-04",
   "cashback": "2026-12-04",
   "daily": "2026-12-04",
-  "promo": "2026-12-04 17h"
+  "promo": "2026-12-04 18h"
  },
  "_recent": {
   "cashscoretips:newFree": [
@@ -49,6 +49,7 @@
    "c2898f86"
   ],
   "cashscoretips:promo": [
+   "26005535",
    "38044506",
    "13e64f63",
    "754eae00",
@@ -67,8 +68,7 @@
    "46f9d9cb",
    "fb2fe6d7",
    "804ccbae",
-   "e8cd2796",
-   "86f4ef25"
+   "e8cd2796"
   ],
   "cashscoretips:discount": [
    "7153ab47",
@@ -90,10 +90,10 @@
    "b0a039b3"
   ],
   "cashscoretips:wonVip": [
+   "f9601f6b",
    "441f06a3",
    "24f5ccda",
-   "9486e64d",
-   "fc04ac13"
+   "9486e64d"
   ],
   "cashscoretips:newVip": [
    "475b3d42",
