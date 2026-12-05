@@ -22,7 +22,7 @@
    "id:14620": "win"
   },
   "special-tips": {
-   "id:14607": "pending",
+   "id:14607": "win",
    "id:14613": "win",
    "id:14617": "win"
   }
@@ -90,10 +90,10 @@
    "15c2ac60"
   ],
   "cashscoretips:wonVip": [
+   "9e4e94ec",
    "9486e64d",
    "fc04ac13",
-   "f9601f6b",
-   "441f06a3"
+   "f9601f6b"
   ],
   "cashscoretips:newVip": [
    "309d3a91",
