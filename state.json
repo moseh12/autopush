@@ -1,7 +1,8 @@
 {
  "cashscoretips": {
   "sure-tips": {
-   "id:14639": "pending"
+   "id:14639": "pending",
+   "id:14647": "pending"
   },
   "over-tips": {},
   "daily-tips": {
@@ -17,7 +18,8 @@
    "id:14636": "pending"
   },
   "premium-tips": {
-   "id:14644": "pending"
+   "id:14644": "pending",
+   "id:14648": "pending"
   },
   "special-tips": {
    "id:14642": "pending"
@@ -31,12 +33,12 @@
  },
  "_recent": {
   "cashscoretips:newFree": [
+   "0fbaf30a",
    "d8fea4c8",
    "33195630",
    "2e169938",
    "e51e63be",
-   "820d4f97",
-   "c466fa75"
+   "820d4f97"
   ],
   "cashscoretips:newVipMany": [
    "f5e795e9",
@@ -92,11 +94,11 @@
    "f9601f6b"
   ],
   "cashscoretips:newVip": [
+   "8e58c892",
    "475b3d42",
    "29c4b4a4",
    "8621375e",
-   "ec3e3bbf",
-   "309d3a91"
+   "ec3e3bbf"
   ],
   "cashscoretips:daily": [
    "f6893246",
