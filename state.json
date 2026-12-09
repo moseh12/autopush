@@ -14,11 +14,11 @@
    "id:14730": "pending"
   },
   "draws-tips": {
-   "id:14713": "pending",
+   "id:14713": "win",
    "id:14718": "pending"
   },
   "premium-tips": {
-   "id:14732": "pending",
+   "id:14732": "win",
    "id:14734": "pending"
   },
   "special-tips": {
@@ -29,7 +29,7 @@
  },
  "_sent": {
   "discount": "2026-12-09",
-  "cashback": "2026-12-09",
+  "cashback": "2026-12-10",
   "daily": "2026-12-09",
   "promo": "2026-12-09 21h"
  },
@@ -77,10 +77,10 @@
    "5ef67412"
   ],
   "cashscoretips:cashback": [
+   "5f32b3fd",
    "5566948f",
    "161bb26a",
-   "93cbd9ec",
-   "8d741af6"
+   "93cbd9ec"
   ],
   "cashscoretips:wonVipMany": [
    "e42f245f",
@@ -89,10 +89,10 @@
    "15c2ac60"
   ],
   "cashscoretips:wonVip": [
+   "9486e64d",
+   "f9601f6b",
    "24f5ccda",
-   "441f06a3",
-   "9e4e94ec",
-   "9486e64d"
+   "441f06a3"
   ],
   "cashscoretips:newVip": [
    "8e58c892",
