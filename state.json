@@ -15,7 +15,7 @@
   },
   "draws-tips": {
    "id:14713": "win",
-   "id:14718": "pending"
+   "id:14718": "win"
   },
   "premium-tips": {
    "id:14732": "win",
@@ -89,10 +89,10 @@
    "15c2ac60"
   ],
   "cashscoretips:wonVip": [
+   "fc04ac13",
    "9486e64d",
    "f9601f6b",
-   "24f5ccda",
-   "441f06a3"
+   "24f5ccda"
   ],
   "cashscoretips:newVip": [
    "8e58c892",
