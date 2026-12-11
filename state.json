@@ -32,7 +32,7 @@
   "discount": "2026-12-11",
   "cashback": "2026-12-11",
   "daily": "2026-12-11",
-  "promo": "2026-12-11 19h"
+  "promo": "2026-12-11 20h"
  },
  "_recent": {
   "cashscoretips:newFree": [
@@ -50,6 +50,7 @@
    "c2898f86"
   ],
   "cashscoretips:promo": [
+   "51cccf23",
    "fb2fe6d7",
    "e8cd2796",
    "c9b64056",
@@ -68,8 +69,7 @@
    "0afb6905",
    "94a4542c",
    "13e64f63",
-   "3456aa88",
-   "171a0c70"
+   "3456aa88"
   ],
   "cashscoretips:discount": [
    "7153ab47",
