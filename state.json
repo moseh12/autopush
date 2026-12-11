@@ -1,8 +1,8 @@
 {
  "cashscoretips": {
   "sure-tips": {
-   "id:14770": "pending",
-   "id:14781": "pending"
+   "id:14770": "win",
+   "id:14781": "loss"
   },
   "over-tips": {},
   "daily-tips": {
@@ -119,10 +119,10 @@
    "184a09e0"
   ],
   "cashscoretips:wonFree": [
+   "41111983",
    "aa9d80bd",
    "0e05d399",
-   "ad18a0e1",
-   "7a4707d1"
+   "ad18a0e1"
   ],
   "cashscoretips:wonFreeMany": [
    "5c43fc7d",
