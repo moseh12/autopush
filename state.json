@@ -4,7 +4,9 @@
    "id:14792": "pending"
   },
   "over-tips": {},
-  "daily-tips": {},
+  "daily-tips": {
+   "id:14800": "pending"
+  },
   "htft-tips": {
    "id:14794": "pending",
    "id:14796": "pending"
@@ -86,11 +88,11 @@
    "24f5ccda"
   ],
   "cashscoretips:newVip": [
+   "29c4b4a4",
    "ec3e3bbf",
    "8e58c892",
    "f7cae257",
-   "309d3a91",
-   "cb726802"
+   "309d3a91"
   ],
   "cashscoretips:daily": [
    "347709ba",
