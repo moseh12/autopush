@@ -16,7 +16,9 @@
    "id:14823": "pending",
    "id:14828": "pending"
   },
-  "premium-tips": {},
+  "premium-tips": {
+   "id:14838": "pending"
+  },
   "special-tips": {
    "id:14822": "pending",
    "id:14830": "pending"
@@ -91,11 +93,11 @@
    "f9601f6b"
   ],
   "cashscoretips:newVip": [
+   "8e58c892",
    "8621375e",
    "cb726802",
    "f7cae257",
-   "309d3a91",
-   "ec3e3bbf"
+   "309d3a91"
   ],
   "cashscoretips:daily": [
    "c240dd1c",
