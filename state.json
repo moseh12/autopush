@@ -1,35 +1,47 @@
 {
  "cashscoretips": {
-  "sure-tips": {},
+  "sure-tips": {
+   "id:14877": "pending"
+  },
   "over-tips": {},
-  "daily-tips": {},
-  "htft-tips": {},
-  "draws-tips": {},
-  "premium-tips": {},
+  "daily-tips": {
+   "id:14879": "pending"
+  },
+  "htft-tips": {
+   "id:14874": "pending"
+  },
+  "draws-tips": {
+   "id:14875": "pending",
+   "id:14876": "pending"
+  },
+  "premium-tips": {
+   "id:14881": "pending"
+  },
   "special-tips": {}
  },
  "_sent": {
   "discount": "2026-12-14",
   "cashback": "2026-12-15",
   "daily": "2026-12-15",
-  "promo": "2026-12-15 9h"
+  "promo": "2026-12-15 10h"
  },
  "_recent": {
   "cashscoretips:newFree": [
+   "c466fa75",
    "2e169938",
    "0fbaf30a",
    "e51e63be",
    "33195630",
-   "b2bcc41b",
-   "820d4f97"
+   "b2bcc41b"
   ],
   "cashscoretips:newVipMany": [
+   "a7a519a0",
    "cb96c84c",
    "f632beb9",
-   "cc6a85a9",
-   "f5e795e9"
+   "cc6a85a9"
   ],
   "cashscoretips:promo": [
+   "bc1c9862",
    "027ddc57",
    "46f9d9cb",
    "9e541fb8",
@@ -48,8 +60,7 @@
    "289e37a5",
    "dd445897",
    "605c9c8f",
-   "735a3c7c",
-   "68da1f86"
+   "735a3c7c"
   ],
   "cashscoretips:discount": [
    "628a24d7",
@@ -76,11 +87,11 @@
    "9486e64d"
   ],
   "cashscoretips:newVip": [
+   "ec3e3bbf",
+   "8e58c892",
+   "475b3d42",
    "29c4b4a4",
-   "8621375e",
-   "cb726802",
-   "309d3a91",
-   "f7cae257"
+   "8621375e"
   ],
   "cashscoretips:daily": [
    "66157fc6",
