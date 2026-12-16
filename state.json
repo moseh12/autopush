@@ -3,7 +3,8 @@
   "sure-tips": {},
   "over-tips": {},
   "daily-tips": {
-   "id:14900": "pending"
+   "id:14900": "pending",
+   "id:14909": "pending"
   },
   "htft-tips": {},
   "draws-tips": {
@@ -14,7 +15,8 @@
    "id:14908": "pending"
   },
   "special-tips": {
-   "id:14903": "pending"
+   "id:14903": "pending",
+   "id:14910": "pending"
   }
  },
  "_sent": {
@@ -85,11 +87,11 @@
    "9486e64d"
   ],
   "cashscoretips:newVip": [
+   "8e58c892",
+   "309d3a91",
    "cb726802",
    "ec3e3bbf",
-   "475b3d42",
-   "29c4b4a4",
-   "8621375e"
+   "475b3d42"
   ],
   "cashscoretips:daily": [
    "66157fc6",
