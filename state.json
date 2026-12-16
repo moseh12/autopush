@@ -2,7 +2,9 @@
  "cashscoretips": {
   "sure-tips": {},
   "over-tips": {},
-  "daily-tips": {},
+  "daily-tips": {
+   "id:14900": "pending"
+  },
   "htft-tips": {},
   "draws-tips": {},
   "premium-tips": {},
@@ -76,11 +78,11 @@
    "9486e64d"
   ],
   "cashscoretips:newVip": [
+   "475b3d42",
    "29c4b4a4",
    "8621375e",
    "309d3a91",
-   "f7cae257",
-   "ec3e3bbf"
+   "f7cae257"
   ],
   "cashscoretips:daily": [
    "66157fc6",
