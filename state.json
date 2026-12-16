@@ -1,31 +1,12 @@
 {
  "cashscoretips": {
-  "sure-tips": {
-   "id:14877": "loss",
-   "id:14884": "loss"
-  },
+  "sure-tips": {},
   "over-tips": {},
-  "daily-tips": {
-   "id:14879": "win",
-   "id:14883": "win"
-  },
-  "htft-tips": {
-   "id:14874": "win",
-   "id:14888": "win"
-  },
-  "draws-tips": {
-   "id:14875": "win",
-   "id:14876": "win"
-  },
-  "premium-tips": {
-   "id:14881": "win",
-   "id:14891": "win"
-  },
-  "special-tips": {
-   "id:14886": "win",
-   "id:14893": "win",
-   "id:14896": "win"
-  }
+  "daily-tips": {},
+  "htft-tips": {},
+  "draws-tips": {},
+  "premium-tips": {},
+  "special-tips": {}
  },
  "_sent": {
   "discount": "2026-12-15",
