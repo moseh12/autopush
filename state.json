@@ -3,10 +3,16 @@
   "sure-tips": {},
   "over-tips": {},
   "daily-tips": {},
-  "htft-tips": {},
+  "htft-tips": {
+   "id:14924": "pending"
+  },
   "draws-tips": {},
-  "premium-tips": {},
-  "special-tips": {}
+  "premium-tips": {
+   "id:14926": "pending"
+  },
+  "special-tips": {
+   "id:14927": "pending"
+  }
  },
  "_sent": {
   "discount": "2026-12-16",
@@ -76,11 +82,11 @@
    "9486e64d"
   ],
   "cashscoretips:newVip": [
+   "ec3e3bbf",
+   "cb726802",
+   "f7cae257",
    "29c4b4a4",
-   "8621375e",
-   "8e58c892",
-   "309d3a91",
-   "cb726802"
+   "8621375e"
   ],
   "cashscoretips:daily": [
    "618a8c2e",
