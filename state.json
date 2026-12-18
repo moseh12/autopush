@@ -1,26 +1,14 @@
 {
  "cashscoretips": {
   "sure-tips": {
-   "id:14930": "win",
-   "id:14935": "win"
+   "id:14940": "pending"
   },
   "over-tips": {},
-  "daily-tips": {
-   "id:14929": "win",
-   "id:14938": "win"
-  },
-  "htft-tips": {
-   "id:14924": "win",
-   "id:14928": "win"
-  },
+  "daily-tips": {},
+  "htft-tips": {},
   "draws-tips": {},
-  "premium-tips": {
-   "id:14926": "win",
-   "id:14937": "win"
-  },
-  "special-tips": {
-   "id:14927": "win"
-  }
+  "premium-tips": {},
+  "special-tips": {}
  },
  "_sent": {
   "discount": "2026-12-17",
@@ -30,12 +18,12 @@
  },
  "_recent": {
   "cashscoretips:newFree": [
+   "e51e63be",
    "8d8445aa",
    "b2bcc41b",
    "d8fea4c8",
    "c466fa75",
-   "2e169938",
-   "0fbaf30a"
+   "2e169938"
   ],
   "cashscoretips:newVipMany": [
    "c2898f86",
