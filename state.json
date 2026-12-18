@@ -1,7 +1,7 @@
 {
  "cashscoretips": {
   "sure-tips": {
-   "id:14940": "pending",
+   "id:14940": "win",
    "id:14964": "pending"
   },
   "over-tips": {},
@@ -118,10 +118,10 @@
    "1da89288"
   ],
   "cashscoretips:wonFree": [
+   "e8e8167b",
    "21934148",
    "41111983",
-   "aa9d80bd",
-   "0e05d399"
+   "aa9d80bd"
   ],
   "cashscoretips:wonFreeMany": [
    "7ffc3c85",
