@@ -21,7 +21,11 @@
    "id:15025": "pending",
    "id:15027": "pending"
   },
-  "special-tips": {}
+  "special-tips": {
+   "id:15037": "pending",
+   "id:15038": "pending",
+   "id:15042": "pending"
+  }
  },
  "_sent": {
   "discount": "2026-12-20",
@@ -39,10 +43,10 @@
    "e51e63be"
   ],
   "cashscoretips:newVipMany": [
+   "f5e795e9",
    "c2898f86",
    "cb96c84c",
-   "a7a519a0",
-   "89acc233"
+   "a7a519a0"
   ],
   "cashscoretips:promo": [
    "c1d49ab3",
