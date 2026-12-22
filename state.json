@@ -1,10 +1,22 @@
 {
  "cashscoretips": {
-  "sure-tips": {},
+  "sure-tips": {
+   "id:15049": "pending",
+   "id:15050": "pending"
+  },
   "over-tips": {},
-  "daily-tips": {},
-  "htft-tips": {},
-  "draws-tips": {},
+  "daily-tips": {
+   "id:15051": "pending",
+   "id:15052": "pending"
+  },
+  "htft-tips": {
+   "id:15053": "pending",
+   "id:15054": "pending"
+  },
+  "draws-tips": {
+   "id:15055": "pending",
+   "id:15056": "pending"
+  },
   "premium-tips": {},
   "special-tips": {}
  },
@@ -24,10 +36,10 @@
    "e51e63be"
   ],
   "cashscoretips:newVipMany": [
-   "f5e795e9",
-   "c2898f86",
-   "cb96c84c",
-   "a7a519a0"
+   "984ffb1d",
+   "a7a519a0",
+   "cc6a85a9",
+   "f5e795e9"
   ],
   "cashscoretips:promo": [
    "68da1f86",
@@ -91,6 +103,7 @@
    "618a8c2e"
   ],
   "cashscoretips:newFreeMany": [
+   "1da89288",
    "804a03ef",
    "184a09e0",
    "b306f6e2",
