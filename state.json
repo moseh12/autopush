@@ -19,9 +19,13 @@
    "id:15055": "pending",
    "id:15056": "pending"
   },
-  "premium-tips": {},
+  "premium-tips": {
+   "id:15072": "pending"
+  },
   "special-tips": {
-   "id:15066": "pending"
+   "id:15066": "pending",
+   "id:15069": "pending",
+   "id:15071": "pending"
   }
  },
  "_sent": {
@@ -40,10 +44,10 @@
    "33195630"
   ],
   "cashscoretips:newVipMany": [
+   "c2898f86",
    "984ffb1d",
    "a7a519a0",
-   "cc6a85a9",
-   "f5e795e9"
+   "cc6a85a9"
   ],
   "cashscoretips:promo": [
    "b872865f",
@@ -92,11 +96,11 @@
    "441f06a3"
   ],
   "cashscoretips:newVip": [
+   "309d3a91",
    "f7cae257",
    "475b3d42",
    "ec3e3bbf",
-   "29c4b4a4",
-   "8621375e"
+   "29c4b4a4"
   ],
   "cashscoretips:daily": [
    "66157fc6",
