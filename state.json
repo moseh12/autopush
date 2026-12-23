@@ -1,33 +1,12 @@
 {
  "cashscoretips": {
-  "sure-tips": {
-   "id:15049": "pending",
-   "id:15050": "pending"
-  },
-  "over-tips": {
-   "id:15063": "pending"
-  },
-  "daily-tips": {
-   "id:15051": "pending",
-   "id:15052": "win"
-  },
-  "htft-tips": {
-   "id:15053": "pending",
-   "id:15054": "pending"
-  },
-  "draws-tips": {
-   "id:15055": "loss",
-   "id:15056": "win"
-  },
-  "premium-tips": {
-   "id:15072": "win",
-   "id:15073": "win"
-  },
-  "special-tips": {
-   "id:15066": "pending",
-   "id:15069": "pending",
-   "id:15071": "pending"
-  }
+  "sure-tips": {},
+  "over-tips": {},
+  "daily-tips": {},
+  "htft-tips": {},
+  "draws-tips": {},
+  "premium-tips": {},
+  "special-tips": {}
  },
  "_sent": {
   "discount": "2026-12-22",
