@@ -22,14 +22,16 @@
    "id:15085": "pending"
   },
   "special-tips": {
-   "id:15088": "pending"
+   "id:15088": "pending",
+   "id:15095": "pending",
+   "id:15098": "pending"
   }
  },
  "_sent": {
   "discount": "2026-12-22",
   "cashback": "2026-12-23",
   "daily": "2026-12-23",
-  "promo": "2026-12-23 12h"
+  "promo": "2026-12-23 13h"
  },
  "_recent": {
   "cashscoretips:newFree": [
@@ -41,12 +43,13 @@
    "0fbaf30a"
   ],
   "cashscoretips:newVipMany": [
+   "cc6a85a9",
    "f5e795e9",
    "c2898f86",
-   "984ffb1d",
-   "a7a519a0"
+   "984ffb1d"
   ],
   "cashscoretips:promo": [
+   "ff7a0d47",
    "9e541fb8",
    "027ddc57",
    "247a7ad3",
@@ -65,8 +68,7 @@
    "86f4ef25",
    "dd445897",
    "563a25ce",
-   "51cccf23",
-   "41965951"
+   "51cccf23"
   ],
   "cashscoretips:discount": [
    "980e9566",
