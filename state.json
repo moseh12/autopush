@@ -10,10 +10,12 @@
    "id:15076": "pending"
   },
   "htft-tips": {
-   "id:15084": "pending"
+   "id:15084": "pending",
+   "id:15090": "pending"
   },
   "draws-tips": {
-   "id:15086": "pending"
+   "id:15086": "pending",
+   "id:15092": "pending"
   },
   "premium-tips": {
    "id:15077": "pending",
@@ -91,11 +93,11 @@
    "9e4e94ec"
   ],
   "cashscoretips:newVip": [
+   "29c4b4a4",
+   "cb726802",
    "8e58c892",
    "475b3d42",
-   "ec3e3bbf",
-   "8621375e",
-   "29c4b4a4"
+   "ec3e3bbf"
   ],
   "cashscoretips:daily": [
    "cc3ee3d3",
