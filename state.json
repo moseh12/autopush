@@ -28,7 +28,7 @@
  },
  "_sent": {
   "discount": "2026-12-24",
-  "cashback": "2026-12-24",
+  "cashback": "2026-12-25",
   "daily": "2026-12-24",
   "promo": "2026-12-24 21h"
  },
@@ -76,10 +76,10 @@
    "74c85729"
   ],
   "cashscoretips:cashback": [
+   "1f84c0f1",
    "5f32b3fd",
    "5566948f",
-   "7318acbf",
-   "161bb26a"
+   "7318acbf"
   ],
   "cashscoretips:wonVipMany": [
    "6e0f06ae",
