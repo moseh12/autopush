@@ -7,14 +7,21 @@
   },
   "over-tips": {},
   "daily-tips": {
-   "id:15139": "pending"
+   "id:15139": "pending",
+   "id:15143": "pending"
   },
-  "htft-tips": {},
+  "htft-tips": {
+   "id:15141": "pending",
+   "id:15147": "pending"
+  },
   "draws-tips": {
    "id:15134": "pending",
    "id:15136": "pending"
   },
-  "premium-tips": {},
+  "premium-tips": {
+   "id:15142": "pending",
+   "id:15150": "pending"
+  },
   "special-tips": {}
  },
  "_sent": {
@@ -33,10 +40,10 @@
    "820d4f97"
   ],
   "cashscoretips:newVipMany": [
+   "f5e795e9",
+   "cc6a85a9",
    "c2898f86",
-   "cb96c84c",
-   "984ffb1d",
-   "a7a519a0"
+   "cb96c84c"
   ],
   "cashscoretips:promo": [
    "13e64f63",
@@ -86,11 +93,11 @@
    "fc04ac13"
   ],
   "cashscoretips:newVip": [
+   "8e58c892",
    "29c4b4a4",
    "cb726802",
    "ec3e3bbf",
-   "8621375e",
-   "309d3a91"
+   "8621375e"
   ],
   "cashscoretips:daily": [
    "f6893246",
