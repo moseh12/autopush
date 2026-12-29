@@ -3,7 +3,9 @@
   "sure-tips": {
    "id:15212": "pending"
   },
-  "over-tips": {},
+  "over-tips": {
+   "id:15219": "pending"
+  },
   "daily-tips": {
    "id:15208": "pending",
    "id:15211": "pending"
@@ -32,12 +34,12 @@
  },
  "_recent": {
   "cashscoretips:newFree": [
+   "c466fa75",
    "0fbaf30a",
    "8d8445aa",
    "b2bcc41b",
    "33195630",
-   "e51e63be",
-   "d8fea4c8"
+   "e51e63be"
   ],
   "cashscoretips:newVipMany": [
    "c2898f86",
