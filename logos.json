@@ -1,8 +1,8 @@
 {
- "updated": "2027-01-01T14:00:12.460Z",
+ "updated": "2027-01-01T14:15:12.522Z",
  "quota": {
   "day": "2027-01-01",
-  "used": 0
+  "used": 1
  },
  "teams": {
   "aarhus fremad": "https://media.api-sports.io/football/teams/6004.png",

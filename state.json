@@ -1,6 +1,8 @@
 {
  "cashscoretips": {
-  "sure-tips": {},
+  "sure-tips": {
+   "id:15233": "pending"
+  },
   "over-tips": {},
   "daily-tips": {},
   "htft-tips": {},
@@ -16,12 +18,12 @@
  },
  "_recent": {
   "cashscoretips:newFree": [
+   "820d4f97",
    "c466fa75",
    "0fbaf30a",
    "8d8445aa",
    "b2bcc41b",
-   "33195630",
-   "e51e63be"
+   "33195630"
   ],
   "cashscoretips:newVipMany": [
    "c2898f86",
