@@ -9,7 +9,7 @@
   "special-tips": {}
  },
  "_sent": {
-  "discount": "2027-01-01",
+  "discount": "2027-01-02",
   "cashback": "2027-01-02",
   "daily": "2027-01-02",
   "promo": "2027-01-02 15h"
@@ -52,11 +52,11 @@
    "ff7a0d47"
   ],
   "cashscoretips:discount": [
+   "852cd952",
    "7153ab47",
    "628a24d7",
    "e8066d24",
-   "74c85729",
-   "980e9566"
+   "74c85729"
   ],
   "cashscoretips:cashback": [
    "7318acbf",
